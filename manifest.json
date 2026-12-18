@@ -1,0 +1,31 @@
+{
+  "version": "0.7.0",
+  "mode": "SYNTHETIC_TEST",
+  "live_inference": false,
+  "llm_calls": false,
+  "files": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "architecture-1.html": "70c9e45a5c2c843ac82210c74429dc48b03321335b009076ebfce52f84c7dcc6",
+    "architecture-2.html": "3a523e2cea25db1b11d47e6df4d7537fa57bfab971a57e05a2f0a177cffaf16c",
+    "architecture-3.html": "cedc7f09c41b1a7c951cd1187e5fca66994f0e0b3268a3639870d269e0b2dcb8",
+    "data-1.html": "3349626904c8ecc30073c007ceacabbb5c9e27771794e3bc156855f0efc8c529",
+    "data-2.html": "3635facdac7b83c73c98b13aaba72d27373df2c0351e4cda84d865aeab95a19f",
+    "data-3.html": "08a2c942ecd3cd6952a5e72db240836d92ebaacec96f02dba45467777046dbc1",
+    "index.html": "311d6cb99decde0f3b430d47ba3027f51120631a1a9982511c7129ae5d04a2ba",
+    "models-1.html": "3f4a6277f78a0afa7fef915161ec58059f509b3f7054daf6441cbcb99c3f54c0",
+    "models-2.html": "4aec5810f06ceb36f150e5c7501d26455316b946954ed0755624bf24960d8e77",
+    "models-3.html": "0ace3d6aa36312675058eaa8e90904596656bf68964cbff488ff90908b012adf",
+    "overview-2.html": "a0be03afb2cded7aca8efe5a90b7641c7b9ae25d611d3be773e343c94a65ccb9",
+    "overview-3.html": "d1690d980461bca5d1054adbf31a2cf2a750e8990da53e9636760f8d08206e98",
+    "predictions-1.csv": "2776ddfc80cbbf5fd9c50c1d5fd18b81f2103ce12b7b36ca6a21d07059448973",
+    "predictions-1.html": "fcab915ac17687a2e28d462b9a7ecc11ceac12e75309f1ef827f01addfee1a57",
+    "predictions-2.csv": "e2c5ac0aea82329427b2925548c756db0e3ce4e0c731094a5b8b42ab3b59d8a6",
+    "predictions-2.html": "13e1dd89db7fc41d6cdd0c9a855f63075d74de87875a048f9769d2b9bb14b56d",
+    "predictions-3.csv": "4070e0eb8b79b9daaefba41147b4c000210e3aaf8a79c9e3b5cf67a714c3dd22",
+    "predictions-3.html": "ed2062d56a934568213853eb3c36463051ae651138b21ca38d1fd3be360f36d5",
+    "reports-1.html": "710a3d400d8c050aa71f4e5c48d9cb0ef32a2c355540a7d51965f83cb7d29124",
+    "reports-2.html": "e541d28b06d07d92f334524ca92e9d583f33302236e72b06497a16872f413ef9",
+    "reports-3.html": "3107f7d9d2675ded739c3f1047bd9a5df704cb777a8ec90bb55f45dfb1d0bd7e",
+    "style.css": "3b3eda1709c9519d358fd7f4984a9bcdd912ce1dcd5e1dbba738617718ed42d4"
+  }
+}
